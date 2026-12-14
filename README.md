@@ -11,7 +11,7 @@ small object to read the values out of. The same description also builds a
 
 ```toml
 [dependencies]
-"github.com/martian56/raven-clap" = "v0.4.0"
+"github.com/martian56/raven-clap" = "v0.5.0"
 ```
 
 ## Usage
